@@ -50,3 +50,9 @@ index 3ac6958..8453b41 100644
 +|/  
 +* ab2df33 docs: update readme in feature branch
 +* 97ed280 chore: initial commit
+
+## Задание 49 (reflog)
+Коммит потерян через reset --hard HEAD~1 и восстановлен через reflog (git reset --hard $HASH).
+
+## Задание 50 (bisect)
+Найден первый плохой коммит: docs: bisect demo 6. Использовал git bisect start/bad/good и grep для проверки BUG.
