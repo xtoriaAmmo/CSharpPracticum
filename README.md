@@ -1,3 +1,5 @@
 # CSharpPracticum
 feature branch
-вариант из main
+<<<<<<< HEAD
+
+>>>>>>> conflict-branch-2
