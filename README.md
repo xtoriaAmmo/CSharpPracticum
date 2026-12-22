@@ -5,3 +5,4 @@ feature branch
 >>>>>>> conflict-branch-2
 Level 2 description
 reflog demo
+commit 1
