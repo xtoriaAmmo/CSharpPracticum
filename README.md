@@ -1,7 +1,3 @@
 # CSharpPracticum
-feature branch
-<<<<<<< HEAD
 
->>>>>>> conflict-branch-2
-Level 2 description
-reflog demo
+Учебный репозиторий по Git (уровни 1–3).
