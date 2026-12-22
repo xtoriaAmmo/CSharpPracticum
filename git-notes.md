@@ -50,3 +50,13 @@ index 3ac6958..8453b41 100644
 +|/  
 +* ab2df33 docs: update readme in feature branch
 +* 97ed280 chore: initial commit
+
+## Задание 49 (reflog)
+- Команды: git commit -m "docs: reflog demo"; git reset --hard HEAD~1; git reflog -n 10; git reset --hard <хеш>; git log --oneline -5
+- После reset коммит пропал из git log, но остался в reflog. Восстановлен через reset --hard по хешу из reflog.
+- Что узнал: reflog хранит историю перемещений HEAD и позволяет вернуть «потерянные» коммиты.
+
+## Задание 50 (bisect)
+- Команды: git checkout -b bisect-demo; 10 коммитов (на 6-м добавлен BUG); git bisect start; git bisect bad; git bisect good <первый коммит>; проверка grep "BUG" README.md; git bisect reset.
+- Найденный коммит: docs: bisect demo 6 (first 'bad' commit).
+- Что узнал: git bisect бинарным поиском находит коммит, который сломал проект.
